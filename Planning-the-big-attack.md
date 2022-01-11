@@ -9,7 +9,7 @@ Just for sure: do you represent the eligible entity? Please read [this page](htt
 Exfiltrating ~5000 computers is a big challenge. Demanding technically, but also physically. To properly execute attack of this size, you will need:
 
 - more than one Drive Badger USB drive (see below)
-- more than one attack operator involved (divided into specializations or areas)
+- more than one attack operator involved ([divided](Configuring-encryption-keys#the-last-resort) into specializations or areas)
 - to gather as much information as possible
 - a good plan
 
