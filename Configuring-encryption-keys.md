@@ -1,14 +1,25 @@
-## I want to attack company X, and I already have a list of ~5000 recovery keys for encrypted drives in employees' computers, bought from IT employee. What should I do next?
+# I want to attack company X, and I already have a list of ~5000 recovery keys for encrypted drives in employees' computers, bought from IT employee. What should I do next?
 
-### Legal aspects
+## Legal aspects
 
 Just for sure: do you represent the eligible entity? Please read [this page](https://github.com/drivebadger/project/wiki/Legal-questions), **before** you go any further.
 
-### Preparing
+## Required equipment
 
 Exfiltrating so many computers is a big challenge. And it requires a plan. Make sure that you read also [this page](Planning-the-big-attack), about gathering information and calculating drive capacities required for a successful attack. And [here](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) you can find our curated list of recommended drive models for your particular needs.
 
-### Looking at these passwords
+## Drive encryption
+
+Drive encryption is becoming something more and more common in recent years. Since 2018, when GDPR became enforceable, drive encryption became a de facto standard for laptops and mobile devices, securing corporate data in case of eg. device theft.
+
+Drive Badger supports [4 most important drive encryption schemes](https://github.com/drivebadger/drivebadger/wiki/Encryption-support). Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys - but **it is up to you to obtain and configure them before the attack** (eg. buy them from disgruntled IT employee).
+
+## How companies store encryption key and how to obtain them?
+
+
+
+
+## Looking at these passwords
 
 Currently Drive Badger supports the following drive encryption schemes:
 
@@ -23,7 +34,7 @@ User generated passwords can take many forms, eg.:
 - `R3c0ve4y_p@sSw0rd`
 - `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - long and totally random passwords mean, that most probably these are not boot-level passwords, at least not for physical machines
 
-### What data do you have exactly?
+## What data do you have exactly?
 
 When buying drive encryption keys (passwords), you need to verify 3 aspects:
 
@@ -50,7 +61,7 @@ PIN codes often mean, that real encryption keys are stored in TPM hardware modul
 
 If you have only passwords, then Drive Badger will need to check all of them on each computer separately. Once found, password will be assigned to encrypted drive, but again, on each Drive Badger drive separately. This is perfectly fine, if you have eg. 10 or 30 passwords. But if you have eg. 1600 passwords to check against 1600 devices, it starts to be painful.
 
-### How do companies store this kind of data
+## How do companies store this kind of data
 
 Most companies, if they have any electronic registries of drive encryption passwords:
 - store **recovery keys** (if possible for given encryption scheme) rather than user generated passwords (as it is harder for user to break something, and due to privacy reasons)
@@ -62,7 +73,7 @@ IT departments responsible for storing such data may be called Helpdesk, Service
 
 Lists directly containing drive serial numbers are very rare (maybe except some servicing protocols etc.) - however if the company is buying branded IT equipment (eg. Dell, HP, possibly others), then invoices can contain the most important serial numbers for each bought equipment part.
 
-### The last resort
+## The last resort
 
 If you don't have enough data to assign each password to particular drive, you can still try to **reduce** the number of passwords to search on each exfiltrated computer, by breaking the big list into smaller pieces using the information that you have - not into individual computers, but into:
 - professions
@@ -83,7 +94,7 @@ Then instead of having eg. 5240 unknown Bitlocker passwords, you can have:
 
 In general, **the more details you get about your target company before the attack, the shorter passwords lists to scan on each computer.**
 
-### Structuring and uploading keys
+## Structuring and uploading keys
 
 When you reach to the point, when you have all available knowledge about obtained encryption keys, it's time to configure them on Drive Badger devices.
 
@@ -110,7 +121,7 @@ Next, you should put these files into Git repositories:
 - if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
 - it it just prints "Already up to date." for each repository, your Drive Badger device is ready
 
-### Protections against untrustworthy attack operators
+## Protections against untrustworthy attack operators
 
 Choosing the right people for the attack operator role is beyond the scope of this page. However, the below advices can help you reduce impact of choosing the wrong person:
 
