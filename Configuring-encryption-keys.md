@@ -14,7 +14,25 @@ Drive encryption is becoming something more and more common in recent years. Sin
 
 Drive Badger supports [4 most important drive encryption schemes](https://github.com/drivebadger/drivebadger/wiki/Encryption-support). Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys - but **it is up to you to obtain and configure them before the attack** (eg. buy them from disgruntled IT employee).
 
-## How companies store encryption key and how to obtain them?
+## How companies store encryption keys and how to obtain them?
+
+Companies that manage hunders or even thousands of computers, are generally trying to automate as much work as possible - this includes encryption key management. Mostly they use Microsoft Active Directory (so called "domain" or "Windows domain"), often combined with [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-whatis) (for integration with web services like Microsoft 365) and/or self-management tools like [ManageEngine](https://www.manageengine.com/products/service-desk/), access management tools like CyberArk and so on.
+
+Active Directory environment is the most obvious place to store recovery keys for Bitlocker encrypted drives (keys are replicated to AD DS automatically, when deploying new computers). Such keys can be later found in `ntds.dit` file, which is replicated to all Domain Controller servers (which usually don't have their drives encrypted).
+
+
+
+Most companies, if they have any electronic registries of drive encryption passwords:
+- store **recovery keys** (if possible for given encryption scheme) rather than user generated passwords (as it is harder for user to break something, and due to privacy reasons)
+- store them along with references to **computer serial number** (factory generated, or provided by local IT departments - eg. Dell Asset Tag), rather than drive serial number
+
+IT departments responsible for storing such data may be called Helpdesk, Service Desk, IT Support, Shared Services Center etc., depending on the philosophy, around which that particular company is built (eg. ITIL, ISO/IEC 27001 etc.).
+
+**The most obvious registry of Bitlocker recovery keys, is Microsoft Active Directory environment**, particularly <tt>ntds.dit</tt> file. It can be found on all Domain Controller servers, and since it's the master database of the whole AD environment, it is protected from direct access and thus stealing it too quickly. However, obtaining this file is [not impossible](https://stealthbits.com/blog/extracting-password-hashes-from-the-ntds-dit-file/), eg. you can recover it from Volume Shadow Copy. And when you got a copy of <tt>ntds.dit</tt> file, you can extract Bitlocker FVE passwords use [this script](https://github.com/gtworek/PSBits/blob/master/Misc/ExtractFVEPasswordsFromNTDS.ps1).
+
+Lists directly containing drive serial numbers are very rare (maybe except some servicing protocols etc.) - however if the company is buying branded IT equipment (eg. Dell, HP, possibly others), then invoices can contain the most important serial numbers for each bought equipment part.
+
+
 
 
 
@@ -62,16 +80,6 @@ PIN codes often mean, that real encryption keys are stored in TPM hardware modul
 If you have only passwords, then Drive Badger will need to check all of them on each computer separately. Once found, password will be assigned to encrypted drive, but again, on each Drive Badger drive separately. This is perfectly fine, if you have eg. 10 or 30 passwords. But if you have eg. 1600 passwords to check against 1600 devices, it starts to be painful.
 
 ## How do companies store this kind of data
-
-Most companies, if they have any electronic registries of drive encryption passwords:
-- store **recovery keys** (if possible for given encryption scheme) rather than user generated passwords (as it is harder for user to break something, and due to privacy reasons)
-- store them along with references to **computer serial number** (factory generated, or provided by local IT departments - eg. Dell Asset Tag), rather than drive serial number
-
-IT departments responsible for storing such data may be called Helpdesk, Service Desk, IT Support, Shared Services Center etc., depending on the philosophy, around which that particular company is built (eg. ITIL, ISO/IEC 27001 etc.).
-
-**The most obvious registry of Bitlocker recovery keys, is Microsoft Active Directory environment**, particularly <tt>ntds.dit</tt> file. It can be found on all Domain Controller servers, and since it's the master database of the whole AD environment, it is protected from direct access and thus stealing it too quickly. However, obtaining this file is [not impossible](https://stealthbits.com/blog/extracting-password-hashes-from-the-ntds-dit-file/), eg. you can recover it from Volume Shadow Copy. And when you got a copy of <tt>ntds.dit</tt> file, you can extract Bitlocker FVE passwords use [this script](https://github.com/gtworek/PSBits/blob/master/Misc/ExtractFVEPasswordsFromNTDS.ps1).
-
-Lists directly containing drive serial numbers are very rare (maybe except some servicing protocols etc.) - however if the company is buying branded IT equipment (eg. Dell, HP, possibly others), then invoices can contain the most important serial numbers for each bought equipment part.
 
 ## The last resort
 
