@@ -39,7 +39,7 @@ Let's start from gathering information. What you need to know before starting pl
 #### Technical security
 
 - how computers, users, accesses, passwords etc. are managed? Active Directory? Azure integration? [ManageEngine](https://www.manageengine.com/pl/service-desk/) or similar management tools?
-- is internal LAN protected with 802.1X or anything other, that prevents cable-connected computers from getting IP from DHCP server? is Internet access allowed? are there any devices (possibly unprotected or poorly protected) visible in the same network?
+- is internal LAN protected with [802.1X](https://en.wikipedia.org/wiki/IEEE_802.1X) or anything other, that prevents cable-connected computers from getting IP from DHCP server? is Internet access allowed? are there any devices (possibly unprotected or poorly protected) visible in the same network?
 - what about their [drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
 - are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Configuring-encryption-keys)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
 - are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
