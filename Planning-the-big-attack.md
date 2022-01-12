@@ -117,12 +117,12 @@ And, to keep things simple, let's say that you have 10 hours for the operation. 
 
 Now, let's count the required capacities:
 
-1. On 8th floor, you have:
+###### On 8th floor, you have:
 
 - 19 Windows/Mac laptops that can be exfiltrated using USB port, with low to moderate expected amount of data (where typical attack should take below 10 minutes per computer)
 - 1 Mac M1 with Thunderbolt 3 with moderate/high expected amount of data (where typical attack, due to Thunderbolt speed also should take below 10 minutes)
 
-2. On 7th floor, you have:
+###### On 7th floor, you have:
 
 - 2 old Windows laptops that can be exfiltrated using USB port, with moderate expected amount of data (where typical attack should take below 20 minutes per computer)
 - 14 high-performance workstations with NVMe support (assuming that you managed to verify exact models), with hundreds of gigabytes of expected data per computer (where typical attack even with NVMe drive should take between 0.5 and 1.5 hours per computers)
