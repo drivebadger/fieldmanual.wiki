@@ -32,21 +32,23 @@ Let's start from gathering information. What you need to know before starting pl
 - how many interesting computers there are on which floor / building segment?
 - types of computers: desktops vs laptops vs servers, Windows vs Linux vs Mac
 - where software developers, graphics and marketing specialists are located (or other positions, that typically have faster computers, but store much more data on them)
-
-- what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
+- at which hours most devices, that typically leave the office "after hours", can be found in place?
+- what about cameras and other forms of physical security? for example, access cards allowing access to certain rooms only? how to circumvent all of these? is Proxmark enough, or will you need some other tools?
 - are there multiple physical routes between important locations? which ones are unprotected? what about fire exits?
-
 
 #### Technical security
 
+- how computers, users, accesses, passwords etc. are managed? Active Directory? Azure integration? [ManageEngine](https://www.manageengine.com/pl/service-desk/) or similar management tools?
+- is internal LAN protected with 802.1X or anything other, that prevents cable-connected computers from getting IP from DHCP server? is Internet access allowed? are there any devices (possibly unprotected or poorly protected) visible in the same network?
 - what about their [drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
 - are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Configuring-encryption-keys)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
 - are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
 
 #### Personal security
 
-- are you looking for something particular? or just for anything useful/valuable?
-- what about people? this is often the weakest point of all security plans, but you still to work on the details
+- are you looking for something particular? or just for anything useful/valuable? your communication strategy amongst individual employees should depend on this answer
+- can you point the specific person(s), from whom it is (at least theoretically) possible to buy recovery codes for encrypted drives? what methods are you ready to use to "convince" them?
+- what about other employees? do you have any ideas, how to use them? people are often the weakest point of all security plans, but you still to work on the details...
 
 Having all this information, you can start thinking about a plan (planning is however far beyond the scope of this page).
 
