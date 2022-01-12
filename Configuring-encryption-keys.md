@@ -6,7 +6,7 @@ Just for sure: do you represent the eligible entity? Please read [this page](htt
 
 ### Preparing
 
-Exfiltrating so many computers is a big challenge. And it requires a plan. Make sure that you read also [this page](Planning-the-big-attack), about gathering information and calculating drive capacities required for a successful attack.
+Exfiltrating so many computers is a big challenge. And it requires a plan. Make sure that you read also [this page](Planning-the-big-attack), about gathering information and calculating drive capacities required for a successful attack. And [here](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) you can find our curated list of recommended drive models for your particular needs.
 
 ### Looking at these passwords
 
