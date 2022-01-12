@@ -13,20 +13,39 @@ Exfiltrating ~5000 computers is a big challenge. Demanding technically, but also
 - to gather as much information as possible
 - a good plan
 
+If you're thinking about particular company, then you probably already have some initial knowledge about it. Start from answering these control questions:
+
+- which (or whose) computers in that company are "interesting" for you, and why? which not?
+- are there any "conditionally interesting" computers? what are these conditions?
+- from "interesting" computers, which are the most important? are you able to list the 10-20 most important ones?
+- are these "interesting" computers comply with 80/20 rule? (would it be sufficient to exfiltrate **only them**, or do you need to exfiltrate all company?)
+
+Honest (and detailed!) answer will help you find the best strategy: attack the entire ~5000 computers, or only eg. 10-30 ones in a way smaller action.
+
+## What do you need to know to make a good plan?
+
 Let's start from gathering information. What you need to know before starting planning, are:
+
+#### Offices and physical security
 
 - physical locations: buildings, floors, locations of interesting departments (obviously **you need to know, where to find the interesting computers**, instead of just exfiltrating everything randomly found in the building)
 - how many interesting computers there are on which floor / building segment?
 - types of computers: desktops vs laptops vs servers, Windows vs Linux vs Mac
 - where software developers, graphics and marketing specialists are located (or other positions, that typically have faster computers, but store much more data on them)
-- which computers are "interesting" and why? which aren't? are there any "conditionally interesting" computers?
-- from "interesting" computers, which are the most important ones?
+
+- what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
+- are there multiple physical routes between important locations? which ones are unprotected? what about fire exits?
+
+
+#### Technical security
+
 - what about their [drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
 - are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Configuring-encryption-keys)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
 - are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
+
+#### Personal security
+
 - are you looking for something particular? or just for anything useful/valuable?
-- what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
-- are there multiple physical routes between important locations? which ones are unprotected? what about fire exits?
 - what about people? this is often the weakest point of all security plans, but you still to work on the details
 
 Having all this information, you can start thinking about a plan (planning is however far beyond the scope of this page).
