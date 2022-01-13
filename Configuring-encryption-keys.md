@@ -31,23 +31,32 @@ IT departments responsible for storing such data may be called Helpdesk, Service
 The above restrictions mean that even if you manage to find an employee with access to such database, and you properly "motivate" him, the very process of acquiring these keys will be either long (to remain unnoticed), or very risky. When [planning an attack on a large company](Planning-the-big-attack), you should consider this problem as one of the biggest threats to the entire plan.
 
 
+## How to recognize the key type?
+
+Currently Drive Badger supports 4 drive encryption schemes - each of them have different looking keys:
+
+- [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)) - uses 2 types of keys: user generated password (known only by the user) and so-called recovery key, which is synchronized with AD, and looks like this: `123456-123456-123456-123456-123456-123456-123456-123456`
+- [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)) - just like Bitlocker, uses 2 types of keys: user generated password and recovery key, which looks like this: `ABCD-1234-5678-90AB-CDEF-1234`
+- [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) - uses 3 types of keys: user generated password, user supplied file, and their combination (Drive Badger supports passwords only)
+- [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) - uses 2 types of keys: user generated password and user supplied file, however there are 8 separate key slots (and there can be up to 8 different passwords)
+
+User generated passwords can take many forms. Looking at their content, you can draw some conclusions:
+- `August!2021` - such passwords mean 2 things:
+   - users are probably forced to change their passwords periodically
+   - this user probably uses similar password schemes also for other accounts
+- `WAW.1817` - such passwords mean 2 things:
+   - this password was probably generated automatically (during Windows installation), not by user
+   - individual elements of this password are probably related to natural factors (eg. "WAW" can mean a computer assigned to an employee in Warsaw, and "1817" is probably either a computer serial number assigned by company during installation, or some tax-related registration number, or part of some serial number that can be found on the computer case)
+   - therefore, predicting possible passwords for given computer is potentially easy, if you have some knowledge about the company, its practices, hardware, or possibly photos of this computer
+- `MyVCBootPassword123` - even without looking at the content of this password, its structure suggests that user avoided special characters to make its natural typing easier (so it's probably used, where pasting password from clipboard is not available)
+- `R3c0ve4y_p@sSw0rd` - if the password is a natural language statement, this statement is most likely true
+- `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - long and totally random passwords mean 2 things:
+   - that most probably these are not boot-level passwords, at least not for physical machines
+   - user probably uses some password manager software
 
 
 
-## Looking at these passwords
 
-Currently Drive Badger supports the following drive encryption schemes:
-
-- [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)) - with recovery keys looking like this: `123456-123456-123456-123456-123456-123456-123456-123456`
-- [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)) - with recovery keys looking like this: `ABCD-1234-5678-90AB-CDEF-1234`, or user generated passwords
-- [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) - with user generated passwords
-- [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) - with user generated passwords
-
-User generated passwords can take many forms, eg.:
-- `August!2021` - such patterns mean, that users are probably forced to change their passwords periodically
-- `MyVCBootPassword123`
-- `R3c0ve4y_p@sSw0rd`
-- `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - long and totally random passwords mean, that most probably these are not boot-level passwords, at least not for physical machines
 
 ## What data do you have exactly?
 
