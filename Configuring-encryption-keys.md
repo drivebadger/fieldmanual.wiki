@@ -152,11 +152,6 @@ Choosing the right people for the attack operator role is beyond the scope of th
 
 Finally, some general tips for choosing the right people:
 
+- Before you give someone access to sensitive data, think twice, if you really trust them - or, **how much** do you trust them. If not enough to entrust your freedom - then don't even start discussing such a possibility with them.
 
-
-
-
-- Before you give someone access to sensitive data, or  , think twice, if you really trust them. If you don't - then don't even start discussing such a possibility with them
-
-
-talking to them about such a possibility, think about whether and to what extent you trust them?
+- Read the [emergency procedure](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) and make sure, that other involved people also read it, **before** they get any devices or accesses to anything.
