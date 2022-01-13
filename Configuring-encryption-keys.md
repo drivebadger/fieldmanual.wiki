@@ -48,7 +48,7 @@ User generated passwords can take many forms. Looking at their content, you can 
    - this password was probably generated automatically (during Windows installation), not by user
    - individual elements of this password are probably related to natural factors (eg. "WAW" can mean a computer assigned to an employee in Warsaw, and "1817" is probably either a computer serial number assigned by company during installation, or some tax-related registration number, or part of some serial number that can be found on the computer case)
    - therefore, predicting possible passwords for given computer is potentially easy, if you have some knowledge about the company, its practices, hardware, or possibly photos of this computer
-- `MyVCBootPassword123` - even without looking at the content of this password, its structure suggests that user avoided special characters to make its natural typing easier (so it's probably used, where pasting password from clipboard is not available)
+- `MyVCBootPassword123` - even without looking at the content of this password, its structure suggests that user avoided special characters to make its manual typing easier (so it's probably used, where pasting password from clipboard is not available)
 - `R3c0ve4y_p@sSw0rd` - if the password is a natural language statement, this statement is most likely true
 - `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - long and totally random passwords mean 2 things:
    - that most probably these are not boot-level passwords, at least not for physical machines
