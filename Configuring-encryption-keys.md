@@ -126,7 +126,7 @@ In general, **the more details you get about your target company before the atta
 
 When you reach to the point, when you have all available knowledge about obtained encryption keys, it's time to configure them on Drive Badger devices.
 
-According to [this article](https://github.com/drivebadger/drivebadger/wiki/Encryption-support), Drive Badger supports 2 types of keys: assigned to drives, and unassigned. Let's start wth these.
+According to [this article](https://github.com/drivebadger/drivebadger/wiki/Encryption-support#key-storage), Drive Badger supports 2 types of keys: assigned to drives, and unassigned. Let's start wth these.
 
 Check the list and, looking at their length and structure, split them into Bitlocker, FileVault, LUKS, VeraCrypt, and possibly other keys/passwords, putting them into proper files - of course not literally into just 4 files, but as many files as you need, according to the above breakdown:
 
