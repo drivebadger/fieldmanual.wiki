@@ -147,3 +147,16 @@ Choosing the right people for the attack operator role is beyond the scope of th
 2. It is wise to register separate Git deployment keys for each Drive Badger device - this way you will be able to "disconnect" any device from future updates in case when it falls into the wrong hands.
 
 3. Finally, you can totally skip the deployment using Git repositories and write your own process oF deploying particular keys to particular devices - just make sure to visit [this page](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) to see, what configuration files do you need, and how they should be organized.
+
+4. Drive Badger allows for having up to 8 separate passwords for [LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)-encrypted target partition. It is wise to use a separate password for each drive, or at least for each operator.
+
+Finally, some general tips for choosing the right people:
+
+
+
+
+
+- Before you give someone access to sensitive data, or  , think twice, if you really trust them. If you don't - then don't even start discussing such a possibility with them
+
+
+talking to them about such a possibility, think about whether and to what extent you trust them?
