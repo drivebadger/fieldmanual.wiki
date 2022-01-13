@@ -55,12 +55,9 @@ User generated passwords can take many forms. Looking at their content, you can 
    - user probably uses some password manager software
 
 
+## How to determine the real value before buying passwords or recovery keys?
 
-
-
-## What data do you have exactly?
-
-When buying drive encryption keys (passwords), you need to verify 3 aspects:
+Before you buy passwords or recovery keys, you need to verify 3 aspects:
 
 1. **Do these passwords match any of Drive Badger's supported encryption schemes and [partition types](https://github.com/drivebadger/drivebadger/wiki/Encryption-support#supported-partition-types-and-filesystems)?** If not - such passwords will be useless for Drive Badger, or possibly will require implementation of some custom logic.
 
@@ -70,13 +67,23 @@ When buying drive encryption keys (passwords), you need to verify 3 aspects:
 	- do they look like PIN codes?
 	- do they have any references to file names or device serial numbers? or just references, without actual passwords?
 
+Remember that serial numbers of hard drives made by different manufacturers have different forms, eg.:
+- `WD-WXB1HB4WRMM5` (Western Digital, consumer drives and USB)
+- `3WGMWHCJ` (Western Digital, server drives and HGST product line)
+- `5NK0071W` (Seagate)
+- `S1XWJ1KS928872` (Samsung)
+- `4C530001311104105165` (SanDisk)
+- `OCZ-481V7ELJU81890TW` (OCZ)
+- `P02012409004` (Plextor)
+
 Bitlocker or Apple FileVault recovery keys are the best option: they are generated once and stay unchanged forever - unlike user generated passwords, which are changed sometimes.
 
 Drive Badger doesn't support any external authentication hardware yet:
 - TPM modules
-- U2F dongles
+- U2F dongles (Yubikey, Google Titan etc.)
 - smart cards
 - biometric devices
+- HSM modules
 - keyfiles combined with passwords
 
 PIN codes often mean, that real encryption keys are stored in TPM hardware module - so Drive Badger won't be able to use them.
@@ -85,13 +92,6 @@ PIN codes often mean, that real encryption keys are stored in TPM hardware modul
 
 If you have only passwords, then Drive Badger will need to check all of them on each computer separately. Once found, password will be assigned to encrypted drive, but again, on each Drive Badger drive separately. This is perfectly fine, if you have eg. 10 or 30 passwords. But if you have eg. 1600 passwords to check against 1600 devices, it starts to be painful.
 
-## How do companies store this kind of data
-
-Most companies, if they have any electronic registries of drive encryption passwords:
-- store **recovery keys** (if possible for given encryption scheme) rather than user generated passwords (as it is harder for user to break something, and due to privacy reasons)
-- store them along with references to **computer serial number** (factory generated, or provided by local IT departments - eg. Dell Asset Tag), rather than drive serial number
-
-Lists directly containing drive serial numbers are very rare (maybe except some servicing protocols etc.) - however if the company is buying branded IT equipment (eg. Dell, HP, possibly others), then invoices can contain the most important serial numbers for each bought equipment part.
 
 ## The last resort
 
@@ -113,6 +113,14 @@ Then instead of having eg. 5240 unknown Bitlocker passwords, you can have:
 - etc.
 
 In general, **the more details you get about your target company before the attack, the shorter passwords lists to scan on each computer.**
+
+
+
+
+
+
+
+
 
 ## Structuring and uploading keys
 
