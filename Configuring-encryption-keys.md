@@ -115,39 +115,28 @@ Then instead of having eg. 5240 unknown Bitlocker passwords, you can have:
 In general, **the more details you get about your target company before the attack, the shorter passwords lists to scan on each computer.**
 
 
-
-
-
-
-
-
-
 ## Structuring and uploading keys
 
-When you reach to the point, when you have all available knowledge about obtained encryption keys, it's time to configure them on Drive Badger devices.
+When you reach the point, when you have all available knowledge about obtained encryption keys, it's time to configure them on Drive Badger devices.
 
-According to [this article](https://github.com/drivebadger/drivebadger/wiki/Encryption-support#key-storage), Drive Badger supports 2 types of keys: assigned to drives, and unassigned. Let's start wth these.
+According to [this article](https://github.com/drivebadger/drivebadger/wiki/Encryption-support#key-storage), Drive Badger supports 2 types of keys: assigned to drives, and unassigned.
 
-Check the list and, looking at their length and structure, split them into Bitlocker, FileVault, LUKS, VeraCrypt, and possibly other keys/passwords, putting them into proper files - of course not literally into just 4 files, but as many files as you need, according to the above breakdown:
+If you have any keys assigned to particular drives, you can configure them using `save-drive-encryption-key.sh` script, or directly upload proper files to [keys directory](https://github.com/drivebadger/drivebadger/wiki/Encryption-support#keys-directory-location).
 
-- [`bitlocker.keys`](https://github.com/drivebadger/keys-bitlocker-demo)
-- [`filevault.keys`](https://github.com/drivebadger/keys-filevault-demo)
-- [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
-- [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
+As for unassigned keys:
 
-Next, you should put these files into Git repositories:
+1. Look at their length and structure (see [above](#how-to-recognize-the-key-type)), split them into recovery keys (Bitlocker and FileVault), and user generated passwords (LUKS, VeraCrypt and possibly other keys/passwords), putting them into separate files.
 
-- create as many private Git repositories as required (one file per repository, and follow the structure of demo repositories linked above)
-- using `/opt/drivebadger/internal/git/key.sh` script create ssh keys named after created repositories
-- register generated public keys as deployment keys for associated repositories
-- look at the end of `/opt/drivebadger/internal/git/pull.sh` script, at first `git pull` command (with variables):
-    - assemble the similar `git clone` commands for your repositories
-    - clone them into `/opt/drivebadger/config` directory on all your Drive Badger devices
+2. Take a look at the example configuration repositories. For each separate group of keys, create a new private repository, containing files named:
+   - [`bitlocker.keys`](https://github.com/drivebadger/keys-bitlocker-demo)
+   - [`filevault.keys`](https://github.com/drivebadger/keys-filevault-demo)
+   - [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
+   - [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
 
-**Once done properly, you'll be able to pull all future changes just by executing `/opt/drivebadger/update.sh` script.** You can test it now by executing it and:
+3. Think, which key groups can be safely joined on the same Drive Badger devices, without prologing key scanning processes (to reduce the overall cost of devices to buy).
 
-- if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
-- it it just prints "Already up to date." for each repository, your Drive Badger device is ready
+4. [Prepare](https://github.com/drivebadger/drivebadger/wiki/Installing) the appropriate number of Drive Badger devices. Don't forget to install proper key repositories on particular devices.
+
 
 ## Protections against untrustworthy attack operators
 
