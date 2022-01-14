@@ -6,6 +6,8 @@ From technical point of view, Pegasus can be divided into several dozen separate
 
 ## 1. Remote infection
 
+Fully remote phone infection ability is in fact the main competitive advantage of Pegasus and the reason, why it is chosen by uniformed services across the world above any other platform - including platforms with much better digital evidence analytics. Especially that Pegasus supports phones and tablets only, and it's not possible to combine evidence obtained from victim's phone and computer in any single tool.
+
 ## 2. Local infection
 
 ## 3. Data exfiltration
