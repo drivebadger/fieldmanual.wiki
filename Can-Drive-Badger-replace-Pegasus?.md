@@ -12,4 +12,20 @@ From technical point of view, Pegasus can be divided into several dozen separate
 
 ## 4. Data analysis and correlation, digital evidence management
 
+### Compatible analysis tools
+
+#### Magnet AXIOM
+
+#### Paraben E3
+
+#### FTK Forensic Toolkit
+
+#### Autopsy
+
+#### other open source tools
+
 ## 5. Supervision, fraud/abuse detection
+
+##### Pegasus
+
+##### Drive Badger
