@@ -10,6 +10,10 @@ Fully remote phone infection ability is in fact the main competitive advantage o
 
 ## 2. Local infection
 
+Drive Badger can "infect" only locally - but full range of targets: computers, servers, mobile phones, tablets, pen drives, and even photo cameras. This functionality was developed for countries, where evidence or backdoor planting is legal, eg. Brasil, Vietnam, China and so on.
+
+As Drive Badger is developed by a civillian company, without any cyberweapon trading licenses etc., it is not directly weaponized, apart from a [simple demo](https://github.com/drivebadger/injectors-playground/tree/master/luks) for Linux hosts. It fully allows [injecting content](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) into exfiltraded filesystems, but it is operator's responsibility to provide any exploits, evidence files or any other content to be injected.
+
 ## 3. Data exfiltration
 
 ## 4. Data analysis and correlation, digital evidence management
