@@ -22,6 +22,9 @@ The whole data exfiltration process is fully automated, based on over [400 uniqu
 
 ## 4. Data analysis and correlation, digital evidence management
 
+Pegasus comes with web panel for surveillance officers, allowing them to browse phone contents in a way similar to how most people uses Google services (especially Drive and Calendar): browse SMS contents, call lists, photos, calendar entries etc.
+
+
 ### Compatible analysis tools
 
 #### Magnet AXIOM
