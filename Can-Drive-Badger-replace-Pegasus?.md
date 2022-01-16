@@ -16,6 +16,10 @@ As Drive Badger is developed by a civillian company, without any cyberweapon tra
 
 ## 3. Data exfiltration
 
+While Pegasus' main competitive advantage is remote infection, Drive Badger excels in efficient data exfiltration, with support for all important [disk encryption methods](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) and fully automated [key matching](Configuring-encryption-keys).
+
+The whole data exfiltration process is fully automated, based on over [400 unique exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules), which reduce the amount of files to be copied by eliminating low-value files and directories from the list, thus save most of the time, that would be spent by "naive" script.
+
 ## 4. Data analysis and correlation, digital evidence management
 
 ### Compatible analysis tools
