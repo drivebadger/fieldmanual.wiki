@@ -24,8 +24,17 @@ The whole data exfiltration process is fully automated, based on over [400 uniqu
 
 Pegasus comes with web panel for surveillance officers, allowing them to browse phone contents in a way similar to how most people uses Google services (especially Drive and Calendar): browse SMS contents, call lists, photos, calendar entries etc.
 
+Drive Badger mainly focuses on quick taking control over victim's data, while all analytics is left to be done using 3rd party computer forensic software (either commercial or also open source).
 
 ### Compatible analysis tools
+
+Below we intentionally skipped tools that:
+
+- don't have an open source, free, free for personal use, trial or demo version - or even a commercial version with reasonable price, that could be paid for just 1 month
+- can work only:
+   - in original LAN (eg. Wireshark or other network traffic analyzers)
+   - on the original computer (eg. [Volatility Framework](https://www.volatilityfoundation.org/releases), or otherwise awesome [Nirsoft](https://www.nirsoft.net/) tools)
+   - on a block image of the original drive (eg. most file recovery tools)
 
 #### Magnet AXIOM
 
