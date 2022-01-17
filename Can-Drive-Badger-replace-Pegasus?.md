@@ -38,7 +38,7 @@ Below we intentionally skipped tools that:
 
 #### Magnet AXIOM
 
-It's a definite leader among forensic analytics tools. [AXIOM package](https://www.magnetforensics.com/products/magnet-axiom/) consists of 2 separate tools: [Process and Examine (in one you operate on raw source materials, while the other is for conducting evidence analysis - of course this makes sense during formal investigations, where all knowledge is collected for use in the trial - while Drive Badger is designed for collecting operational knowledge).
+It's a definite leader among forensic analytics tools. [AXIOM package](https://www.magnetforensics.com/products/magnet-axiom/) consists of 2 separate tools: [Process and Examine](https://support.magnetforensics.com/s/product-documentation) (in one you operate on raw source materials, while the other is for conducting evidence analysis - of course this makes sense during formal investigations, where all knowledge is collected for use in the trial - while Drive Badger is designed for collecting operational knowledge).
 
 AXIOM is a paid (and expensive) toolkit. Official trial version is available - however it requires not just filling the registration form, but also being verified by Magnet Forensics. In Internet, it's also easy to find cracked versions 4.10.0.23663 and 3.11.0.19007, <b>without malware</b>.
 
