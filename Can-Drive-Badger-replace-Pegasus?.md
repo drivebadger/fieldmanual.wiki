@@ -40,11 +40,19 @@ Below we intentionally skipped tools that:
 
 It's a definite leader among forensic analytics tools. [AXIOM package](https://www.magnetforensics.com/products/magnet-axiom/) consists of 2 separate tools: [Process and Examine](https://support.magnetforensics.com/s/product-documentation) (in one you operate on raw source materials, while the other is for conducting evidence analysis - of course this makes sense during formal investigations, where all knowledge is collected for use in the trial - while Drive Badger is designed for collecting operational knowledge).
 
-AXIOM is a paid (and expensive) toolkit. Official trial version is available - however it requires not just filling the registration form, but also being verified by Magnet Forensics. In Internet, it's also easy to find cracked versions 4.10.0.23663 and 3.11.0.19007, <b>without malware</b>.
+AXIOM is a paid (and expensive) toolkit. Official trial version is available, however it requires not just filling the registration form, but also being verified by Magnet Forensics. In Internet, it's also easy to find cracked versions 4.10.0.23663 and 3.11.0.19007, <b>without malware</b>.
 
 #### Paraben E3
 
+Another commercial tool, in our opinion even better than AXIOM (especially when analyzing non-Windows platforms, eg. Apple devices) is Paraben E3, which has a [free version](https://paraben.com/free-dfir-tools/) - functionally restricted, but fully functional regarding phones.
+
+Registration is just a formality and [the download link](https://drive.google.com/file/d/1JPCIZxeSMNA5G8WbT0i711aYzc-G5SKJ/view?usp=sharing) comes in email right after completing the form.
+
 #### FTK Forensic Toolkit
+
+If you know the very popular, free FTK Imager software - [FTK Forensic Toolkit](https://www.exterro.com/forensic-toolkit) is a full forensic analysis suite, developed by the same company.
+
+The trial version can be [simply downloaded](https://accessdata.com/product-download/forensic-toolkit-ftk-version-7.1.0), without any previous verification, or even registration form.
 
 #### Autopsy
 
