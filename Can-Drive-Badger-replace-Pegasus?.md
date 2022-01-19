@@ -91,7 +91,7 @@ All these rules are intended to prevent abuse - both individual (eg. surveillanc
 Drive Badger is based on completely different assumptions:
 
 - to [start using it](https://github.com/drivebadger/drivebadger/wiki/How-to-start%3F), you don't need any [consent from your superiors](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#my-country-bought-pegasus-or-any-similar-solution-do-our-police-officers-still-need-drive-badger-for-anything)
-- **surveillance officer has absolute power (root privileges) over his own Drive Badger/Mobile Badger devices, and over exfiltrated data**
+- surveillance officer has absolute power (root privileges) over his own Drive Badger/Mobile Badger devices, and over exfiltrated data
 - all devices are privately owned by the surveillance officer (or organizer in case of [bigger attacks](Planning-the-big-attack))
 - devices log only technical events (required for [troubleshooting](https://github.com/drivebadger/drivebadger/wiki/Troubleshooting), and only internally), but nothing more
 - target partitions (holding exfiltrated data) are [encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance), with up to 8 independent access passwords
