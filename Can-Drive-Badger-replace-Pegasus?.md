@@ -84,7 +84,7 @@ In case both for Pegasus, and any other system to be officially approved as tool
 - there is a "four eyes principle", and it is required for all reconfiguration and wiretapping activities, possibly combined with review/versioning mechanisms (so one person is unable to do anything significant alone)
 - **surveillance officer is only a pawn, fully accountable for his actions**
 
-All these rules are intended to prevent abuse - both individual (eg. surveillance operator suspects his wife of infidelity and would like to spy her) and institutional (eg. [spying politicians or journalists](https://www.theguardian.com/world/2021/dec/28/poland-pegasus-spyware-donald-tusk)). In practice, **since these restrictions don't really work in the first case, is it fair to enforce them in the second one?**
+All these rules are intended to prevent abuse - both individual (eg. surveillance operator suspects his wife of infidelity and would like to spy her) and institutional (eg. [spying politicians or journalists](https://www.theguardian.com/world/2021/dec/28/poland-pegasus-spyware-donald-tusk)). In practice, **since these restrictions don't really work in the first case, is it fair to still enforce them in the second one?**
 
 ##### Drive Badger
 
