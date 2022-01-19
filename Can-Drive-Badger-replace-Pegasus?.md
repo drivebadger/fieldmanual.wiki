@@ -56,6 +56,12 @@ The trial version can be [simply downloaded](https://accessdata.com/product-down
 
 #### Autopsy
 
+The above 3 packages are commercial, very expensive tools, with proprietary solutions for working with digital evidence - so user can operate not only at **raw data** level (eg. photos, SMS history etc.), but there are higher, abstract levels: **evidence** and **investigation**.
+
+Different types and parts of raw data can be grouped together, forming an evidence. And evidence can be attached to investigation. Finally, these data can be exported in imported, which, especially for AXIOM, allows cooperation of many experts on the same investigations directly in AXIOM, not just at the paper level.
+
+[Autopsy](https://www.autopsy.com/download/) (often bundled with [The Sleuth Kit](https://www.sleuthkit.org/), for analyzing drive images) is probably the only open source tool (comparing eg. to the below ones), that is not just a compilation of open source components, but provides its own panel, that at least tries to follow this commercial approach.
+
 #### other open source tools
 
 ## 5. Supervision, fraud/abuse detection
