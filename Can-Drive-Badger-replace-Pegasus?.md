@@ -87,3 +87,14 @@ In case both for Pegasus, and any other system to be officially approved as tool
 All these rules are intended to prevent abuse - both individual (eg. surveillance operator suspects his wife of infidelity and would like to spy her) and institutional (eg. [spying politicians or journalists](https://www.theguardian.com/world/2021/dec/28/poland-pegasus-spyware-donald-tusk)). In practice, **since these restrictions don't really work in the first case, is it fair to enforce them in the second one?**
 
 ##### Drive Badger
+
+Drive Badger is based on completely different assumptions:
+
+- to [start using it](https://github.com/drivebadger/drivebadger/wiki/How-to-start%3F), you don't need any [consent from your superiors](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#my-country-bought-pegasus-or-any-similar-solution-do-our-police-officers-still-need-drive-badger-for-anything)
+- **surveillance officer has absolute power (root privileges) over his own Drive Badger/Mobile Badger devices, and over exfiltrated data**
+- all devices are privately owned by the surveillance officer (or organizer in case of [bigger attacks](Planning-the-big-attack))
+- devices log only technical events (required for [troubleshooting](https://github.com/drivebadger/drivebadger/wiki/Troubleshooting), and only internally), but nothing more
+- target partitions (holding exfiltrated data) are [encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance), with up to 8 independent access passwords
+- in case of physicall loss of the device, it can't be distinguished from regular Kali Linux Live [without knowing the proper password](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure)
+
+Of course, surveillance officer can still be held accountable for everything that happens outside the devices themselves - especially if their actions are recorded by cameras. Therefore, in each attack, there should be as little improvisation as possible, and as many strictly planned and rehearsed actions as possible. 
