@@ -1,6 +1,6 @@
 Drive Badger is sometimes being compared to, recently popular in media, [Pegasus spyware platform](https://en.wikipedia.org/wiki/Pegasus_(spyware)), developed by Israeli company NSO Group. In this article, we'll try, without going too far into technical details, to compare the functionalities of both platforms from purely functional side.
 
-From technical point of view, Pegasus can be divided into several dozen separate functional modules (mostly related to remote infection and subsequent analysis of the victim's actions). But functionally, looking from the perspective of surveillance officer, it can be divided into 5 functional blocks: 
+From [technical point of view](https://tinyurl.com/pegasus-vs), Pegasus can be divided into several dozen separate functional modules (mostly related to remote infection and subsequent analysis of the victim's actions). But functionally, looking from the perspective of surveillance officer, it can be divided into 5 functional blocks: 
 
 <img src="https://payload.pl/wp-content/uploads/2022/01/pegasus-drawio-en.png">
 
