@@ -64,6 +64,16 @@ Different types and parts of raw data can be grouped together, forming an eviden
 
 #### other open source tools
 
+THe below recommended open source tools, are actually just specialized Linux distributions, based on either Debian or Ubuntu, with added bunch of generally known, open source, security-related programs: live forensic scanners, drive image scanners, filesystem scanners, network scanners, Windows registry scanners (eg. [RegRipper](https://www.kali.org/tools/regripper/)), cloud content scanners, OSINT tools and so on, glued together in a better or worse way.
+
+But still, different programs for each purpose, and working on raw data (computer or drive) level only, instead of uniform panel for investigators without IT experience.
+
+- [SANS SIFT](https://www.sans.org/tools/sift-workstation/) - you need to register to download [OVA image](https://pliki.wiki/extension/ova) (ready to run in eg. VirtualBox), or you can download Ubuntu and WSL (Windows 10) installers without registration
+- [CAINE](https://www.caine-live.net/)
+- [CSI Linux](https://csilinux.com/)
+- [Parrot OS](https://www.parrotsec.org/)
+- [Kali Linux](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Kali-Linux) - ten sam, na którego nakładką jest Funkcjonariusz
+
 ## 5. Supervision, fraud/abuse detection
 
 ##### Pegasus
