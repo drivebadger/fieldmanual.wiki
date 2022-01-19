@@ -68,7 +68,7 @@ THe below recommended open source tools, are actually just specialized Linux dis
 
 But still, different programs for each purpose, and working on raw data (computer or drive) level only, instead of uniform panel for investigators without IT experience.
 
-- [SANS SIFT](https://www.sans.org/tools/sift-workstation/) - you need to register to download [OVA image](https://pliki.wiki/extension/ova) (ready to run in eg. VirtualBox), or you can download Ubuntu and WSL (Windows 10) installers without registration
+- [SANS SIFT](https://www.sans.org/tools/sift-workstation/) - you need to register to download ready-to-run VirtualBox appliance, or alternatively you can download Ubuntu and WSL (Windows 10) installers without registration
 - [CAINE](https://www.caine-live.net/)
 - [CSI Linux](https://csilinux.com/)
 - [Parrot OS](https://www.parrotsec.org/)
@@ -77,5 +77,13 @@ But still, different programs for each purpose, and working on raw data (compute
 ## 5. Supervision, fraud/abuse detection
 
 ##### Pegasus
+
+In case both for Pegasus, and any other system to be officially approved as tool for armed forces:
+
+- all activities related to maintenance and current usage of the system, are divided into roles and permissions - so the surveillance officer don't have access to global configuration, or even particular wiretap configuration, while people from technical support can't listen victims' activities
+- there is a "four eyes principle", and it is required for all reconfiguration and wiretapping activities, possibly combined with review/versioning mechanisms (so one person is unable to do anything significant alone)
+- **surveillance officer is only a pawn, fully accountable for his actions**
+
+All these rules are intended to prevent abuse - both individual (eg. surveillance operator suspects his wife of infidelity and would like to spy her) and institutional (eg. [spying politicians or journalists](https://www.theguardian.com/world/2021/dec/28/poland-pegasus-spyware-donald-tusk)). In practice, **since these restrictions don't really work in the first case, is it fair to enforce them in the second one?**
 
 ##### Drive Badger
