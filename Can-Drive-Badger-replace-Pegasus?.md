@@ -72,7 +72,7 @@ But still, different programs for each purpose, and working on raw data (compute
 - [CAINE](https://www.caine-live.net/)
 - [CSI Linux](https://csilinux.com/)
 - [Parrot OS](https://www.parrotsec.org/)
-- [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) - ten sam, na którego nakładką jest Funkcjonariusz
+- [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) - exactly the same, which is the base system for Drive Badger
 
 ## 5. Supervision, fraud/abuse detection
 
