@@ -7,7 +7,14 @@ War is not just about tanks, missiles, rifles and other "classic warfare" equipm
 
 Russian IT infrastructure is quite different, than in many countries:
 
-- all government and official infrastructure is required to be located in Russia, without relying on external cloud providers (since 2019, services provided by Amazon Web Services, Microsoft Azure, Google Cloud etc. are completely forbidden for official use)
+- all government and official infrastructure is required to be located in Russia, without relying on external cloud providers
+- since 2019, services provided by Amazon Web Services, Microsoft Azure, Google Cloud etc. are completely forbidden for official use
 - of course they use virtualization, just like the rest of IT world - but mostly on local, on-premise infrastructure
 - mostly on VMware vSphere and Hyper-V - or free VMware ESXi in smaller offices
 
+In March 2022, Russian authorities announced that they want to go even further about their "Internet independence" - which is obviously related to their war against Ukraine:
+
+
+<img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut1.jpg" width="350">
+
+<img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut2.jpg" width="350">
