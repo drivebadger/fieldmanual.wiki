@@ -22,7 +22,7 @@ In March 2022, Russian authorities announced that they want to go even further a
 
 ## What is Drive Badger and how can it help?
 
-Drive Badger is a platform for data exfiltration – which means, for **copying data from someone's computer or mobile device to external USB drive**. Mostly in a stealth way, without knowledge or consent of the owner. Invisible to the installed security software: (nti-virus, DLP, SIEM, EDR etc.
+Drive Badger is a platform for data exfiltration – which means, for **copying data from someone's computer or mobile device to external USB drive**. Mostly in a stealth way, without knowledge or consent of the owner. Invisible to the installed security software: anti-virus, DLP, SIEM, EDR etc.
 
 But Drive Badger is different than forensic tools. It's not focused on securing and documenting evidence. Instead, it's focused around splitting all found data into:
 
