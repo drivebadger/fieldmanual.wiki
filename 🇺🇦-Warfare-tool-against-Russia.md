@@ -18,3 +18,15 @@ In March 2022, Russian authorities announced that they want to go even further a
 <img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut1.jpg" width="200">
 
 <img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut2.jpg" width="200">
+
+
+## What is Drive Badger and how can it help?
+
+Drive Badger is a platform for data exfiltration – which means, for **copying data from someone's computer or mobile device to external USB drive**. Mostly in a stealth way, without knowledge or consent of the owner. Invisible to the installed security software: (nti-virus, DLP, SIEM, EDR etc.
+
+But Drive Badger is different than forensic tools. It's not focused on securing and documenting evidence. Instead, it's focused around splitting all found data into:
+
+- valuable data, worth exfiltration
+- worthless data, excluded from exfiltration thanks to over 400 unique [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules)
+
+Using this approach, Drive Badger is able to reduce the amount of files to be copied by 95%, and also save a lot of time.
