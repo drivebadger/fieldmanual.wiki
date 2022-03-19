@@ -3,7 +3,7 @@ War is not just about tanks, missiles, rifles and other "classic warfare" equipm
 **Today**, war is also - if not more - about IT and communication infrastructure. About all these systems, that allow modern society to communicate between each other.
 
 
-## IT infrastructure in Russia
+## Basic facts about IT infrastructure in Russia
 
 Russian IT infrastructure is quite different, than in many countries:
 
@@ -15,6 +15,6 @@ Russian IT infrastructure is quite different, than in many countries:
 In March 2022, Russian authorities announced that they want to go even further about their "Internet independence" - which is obviously related to their war against Ukraine:
 
 
-<img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut1.jpg" width="350">
+<img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut1.jpg" width="200">
 
-<img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut2.jpg" width="350">
+<img src="https://payload.pl/wp-content/uploads/2022/03/russia-cut2.jpg" width="200">
