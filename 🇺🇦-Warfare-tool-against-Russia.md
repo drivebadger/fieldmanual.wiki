@@ -38,7 +38,7 @@ Drive Badger can do much more, than just exfiltration. Let's focus on 3 key aspe
 
 ### Exfiltrating VMware and Hyper-V
 
-The problem with virtualization servers is about drive space reservation: they contain several virtual drive image files, where only a small degree of reserved space is occupied by valuable files, while all the rest space:
+The problem with exfiltrating virtualization servers is about **drive space reservation**: they contain several virtual drive image files, where only a small degree of reserved space is occupied by valuable files, while all the rest space:
 
 - is free - just like in any other computer, but multiplied by the number of virtual machines
 - is occupied by files and directories that would have been skipped by Drive Badger's [exclusion rules](Exclusion-rules)
