@@ -84,7 +84,7 @@ You can automate building Drive Badger devices using [deployment-scripts](https:
 
 ## Operator safety in case of getting caught
 
-Drive Badger ensures [operator safety](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) by encrypting its persistent partition (the one on [your USB drive](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware), to which exfiltrated files are saved). In case of [getting caught](https://github.com/drivebadger/project/wiki/Legal-questions), there is no way to distinguish between Drive Badger drive, and ordinary [Kali Linux Live](Kali-Linux) drive, or to prove the fact of data exfiltration, until someone knows the proper password. 
+Drive Badger ensures [operator safety](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) by encrypting its persistent partition (the one on [your USB drive](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware), to which exfiltrated files are saved). In case of [getting caught](https://github.com/drivebadger/project/wiki/Legal-questions), there is no way to distinguish between Drive Badger drive, and ordinary [Kali Linux Live](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) drive, or to prove the fact of data exfiltration, until someone knows the proper password. 
 
 ## Legal aspects
 
