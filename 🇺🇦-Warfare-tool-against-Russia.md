@@ -72,12 +72,19 @@ During war, it can be used for:
 - injecting all kinds of malicious software:
    - backdoors allowing for remote access in non-standard ways
    - spyware allowing to receive data from the device in the future
-   - ransomware or wipers, that can encrypt, wipe or modify some important data at later stage (long after you finish and get back safely)
+   - ransomware or wipers, that can encrypt, wipe or otherwise modify some important data at later stage (long after you finish and get back safely)
+
+
+## Creating Drive Badger devices at scale
+
+In normal circumstances, Drive Badger device can be [configured manually](https://github.com/drivebadger/drivebadger/wiki/Installing), step by step, carefully adjusting its configuration for particular attack. However during war, you may need lots of devices - eg. to supply the whole military team with such devices (so anyone in the team, who will physically reach protected servers, will be able to use it).
+
+You can automate building Drive Badger devices using [deployment-scripts](https://github.com/drivebadger/deployment-scripts) repository. Configuring 1 device on fast computer (we suggest [Dell Optiplex 7040 Micro](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware#for-stationary-use-dell-optiplex-7040-micro) - very cheap, while having good performance and 6 USB 3.0 ports) should take no more than 3-4 minutes.
 
 
 ## Operator safety in case of getting caught
 
-Drive Badger ensures [operator safety](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) by encrypting its persistent partition (the one on [your USB drive](Recommended-hardware), to which exfiltrated files are saved). In case of [getting caught](https://github.com/drivebadger/project/wiki/Legal-questions), there is no way to distinguish between Drive Badger drive, and ordinary [Kali Linux Live](Kali-Linux) drive, or to prove the fact of data exfiltration, until someone knows the proper password. 
+Drive Badger ensures [operator safety](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) by encrypting its persistent partition (the one on [your USB drive](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware), to which exfiltrated files are saved). In case of [getting caught](https://github.com/drivebadger/project/wiki/Legal-questions), there is no way to distinguish between Drive Badger drive, and ordinary [Kali Linux Live](Kali-Linux) drive, or to prove the fact of data exfiltration, until someone knows the proper password. 
 
 ## Legal aspects
 
