@@ -51,13 +51,13 @@ While Drive Badger's main functionality is data exfiltration, it is also **able 
 
 During war, it can be used for:
 
-- injecting files that may constitute evidence or discredit chosen people (after finding them "officially" later)
-- injecting keys allowing remote access (eg. to `~/.ssh/authorized_keys` for selected users)
+- [injecting files](https://github.com/drivebadger/injectors-playground/blob/master/ntfs/injector.sh) that may constitute evidence or discredit chosen people (after finding them "officially" later) - including to filesystems [encrypted](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) by Bitlocker, VeraCrypt or LUKS
+- [injecting keys allowing remote access](https://github.com/drivebadger/injectors-playground/tree/master/luks) (eg. to `~/.ssh/authorized_keys` for selected users)
 - replacing passwords stored in files like `/etc/shadow`, `.htpasswd` or other
 - injecting all kinds of malicious software:
    - backdoors allowing for remote access in non-standard ways
    - spyware allowing to receive data from the device in the future
-   - ransomware or wipers, that can wipe or modify some important data at later stage (long after you finish and get back safely)
+   - ransomware or wipers, that can encrypt, wipe or modify some important data at later stage (long after you finish and get back safely)
 
 
 ### Support for 
