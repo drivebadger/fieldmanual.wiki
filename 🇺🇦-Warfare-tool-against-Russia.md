@@ -35,3 +35,13 @@ Using this approach, Drive Badger is able to reduce the amount of files to be co
 ## How Drive Badger can help?
 
 Drive Badger can do much more, than just exfiltration. Let's focus on 3 key aspects: support for [virtualization servers](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers), [filesystem injection](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) and automated [key matching](Configuring-encryption-keys) for [encrypted drives](https://github.com/drivebadger/drivebadger/wiki/Encryption-support).
+
+### Exfiltrating VMware and Hyper-V
+
+The problem with virtualization servers is about drive space reservation: they contain several virtual drive image files, where only a small degree of reserved space is occupied by valuable files, while all the rest space:
+
+- is free - just like in any other computer, but multiplied by the number of virtual machines
+- is occupied by files and directories that would have been skipped by Drive Badger's [exclusion rules](Exclusion-rules)
+
+Drive Badger can recognize virtual drive image files, mount them just like physical drives, and recursively exfiltrate. This allows **exfiltration of big, specialized virtualization servers hosted in data centers**, with hundreds of virtual machines - which are popular in Russia because of their internal restrictions.
+
