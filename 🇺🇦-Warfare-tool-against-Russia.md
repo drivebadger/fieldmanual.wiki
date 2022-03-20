@@ -77,7 +77,7 @@ During war, it can be used for:
 
 ## Creating Drive Badger devices at scale
 
-In normal circumstances, Drive Badger device can be [configured manually](https://github.com/drivebadger/drivebadger/wiki/Installing), step by step, carefully adjusting its configuration for particular attack. However during war, you may need lots of devices - eg. to supply the whole military team with such devices (so anyone in the team, who will physically reach protected servers, will be able to use it).
+In normal circumstances, Drive Badger device can be [configured manually](https://github.com/drivebadger/drivebadger/wiki/Installing), step by step, carefully adjusting its configuration for particular attack. However during war, you may need lots of devices - eg. to supply the whole military team (so anyone in the team, who will physically reach protected servers, will be able to use it).
 
 You can automate building Drive Badger devices using [deployment-scripts](https://github.com/drivebadger/deployment-scripts) repository. Configuring 1 device on fast computer (we suggest [Dell Optiplex 7040 Micro](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware#for-stationary-use-dell-optiplex-7040-micro) - very cheap, while having good performance and 6 USB 3.0 ports) should take no more than 3-4 minutes.
 
