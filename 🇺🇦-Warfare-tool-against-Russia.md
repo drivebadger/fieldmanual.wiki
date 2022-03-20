@@ -60,9 +60,22 @@ During war, it can be used for:
    - ransomware or wipers, that can encrypt, wipe or modify some important data at later stage (long after you finish and get back safely)
 
 
-### Support for 
+### Support for drive encryption
 
+[Drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) is becoming something more and more common in recent years. Since 2018, when GDPR became enforceable, drive encryption became a de facto standard for laptops and mobile devices, securing government and corporate data in case of eg. device theft. However, drive encryption on servers is still something unusual.
 
+Drive Badger supports 4 most important drive encryption schemes:
+
+- [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)) (native encryption method for Windows)
+- [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) (native encryption method for Linux)
+- [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)) (native encryption method for Mac OS)
+- [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) (mainly used on Windows, sometimes also on Linux)
+
+Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys, and can **automatically discover, which keys match particular encrypted drives** - but it is up to you to obtain and configure these keys before the attack (eg. [buy them from disgruntled IT employee](Configuring-encryption-keys)).
+
+## Operator safety in case of getting caught
+
+Drive Badger ensures [operator safety](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) by encrypting its persistent partition (the one on [your USB drive](Recommended-hardware), to which exfiltrated files are saved). In case of [getting caught](https://github.com/drivebadger/project/wiki/Legal-questions), there is no way to distinguish between Drive Badger drive, and ordinary [Kali Linux Live](Kali-Linux) drive, or to prove the fact of data exfiltration, until someone knows the proper password. 
 
 ## Legal aspects
 
