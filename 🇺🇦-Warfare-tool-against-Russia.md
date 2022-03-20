@@ -47,7 +47,7 @@ Drive Badger can recognize virtual drive image files, mount them just like physi
 
 ### Exfiltrating encrypted drives
 
-[Drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) is becoming something more and more common in recent years. Since 2018, when GDPR became enforceable, drive encryption became a de facto standard for laptops and mobile devices, securing government and corporate data in case of eg. device theft. However, drive encryption on servers is still something unusual.
+[Drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) is becoming something more and more common in recent years. In 2022, drive encryption is a de facto standard for laptops and mobile devices, securing government and corporate data in case of eg. device theft. However, drive encryption on servers is still something unusual.
 
 Drive Badger supports 4 most important drive encryption schemes:
 
