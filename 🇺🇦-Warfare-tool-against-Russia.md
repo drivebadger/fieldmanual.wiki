@@ -45,7 +45,20 @@ The problem with exfiltrating virtualization servers is about **drive space rese
 
 Drive Badger can recognize virtual drive image files, mount them just like physical drives, and recursively exfiltrate their contents. This allows quick **exfiltration of big, specialized virtualization servers hosted in data centers**, with hundreds of virtual machines - which are popular in Russia because of their internal restrictions.
 
-### Support for filesystem injections
+### Exfiltrating encrypted drives
+
+[Drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) is becoming something more and more common in recent years. Since 2018, when GDPR became enforceable, drive encryption became a de facto standard for laptops and mobile devices, securing government and corporate data in case of eg. device theft. However, drive encryption on servers is still something unusual.
+
+Drive Badger supports 4 most important drive encryption schemes:
+
+- [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)) (native encryption method for Windows)
+- [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) (native encryption method for Linux)
+- [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)) (native encryption method for Mac OS)
+- [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) (mainly used on Windows, sometimes also on Linux)
+
+Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys, and can **automatically discover, which keys match particular encrypted drives** - but it is up to you to obtain and configure these keys before the attack (eg. [buy them from disgruntled IT employee](Configuring-encryption-keys)).
+
+### Making changes to exfiltrated drives
 
 While Drive Badger's main functionality is data exfiltration, it is also **able to make changes to the copied filesystem**: create files or directories, write data into them, rename, delete etc. We call this feature "filesystem injection" and it is done by "injectors". See [injectors-playground](https://github.com/drivebadger/injectors-playground) repository for example scripts.
 
@@ -59,19 +72,6 @@ During war, it can be used for:
    - spyware allowing to receive data from the device in the future
    - ransomware or wipers, that can encrypt, wipe or modify some important data at later stage (long after you finish and get back safely)
 
-
-### Support for drive encryption
-
-[Drive encryption](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) is becoming something more and more common in recent years. Since 2018, when GDPR became enforceable, drive encryption became a de facto standard for laptops and mobile devices, securing government and corporate data in case of eg. device theft. However, drive encryption on servers is still something unusual.
-
-Drive Badger supports 4 most important drive encryption schemes:
-
-- [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)) (native encryption method for Windows)
-- [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) (native encryption method for Linux)
-- [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)) (native encryption method for Mac OS)
-- [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) (mainly used on Windows, sometimes also on Linux)
-
-Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys, and can **automatically discover, which keys match particular encrypted drives** - but it is up to you to obtain and configure these keys before the attack (eg. [buy them from disgruntled IT employee](Configuring-encryption-keys)).
 
 ## Operator safety in case of getting caught
 
