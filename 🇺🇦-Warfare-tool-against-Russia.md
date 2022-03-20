@@ -1,6 +1,6 @@
 War is not just about tanks, missiles, rifles and other "classic warfare" equipment, known from WW2 and previous armed conflicts.
 
-**Today**, war is also - if not more - about IT and communication infrastructure. About all these systems, that allow modern society to communicate between each other.
+**Today**, war is also - if not more - about IT and communication infrastructure. About all these systems, that allow modern society to communicate between each other, or manage the supply chain of military forces. Disrupting such systems, or exfiltrating valuable information from them, can induce much bigger impact on further hostilities, than eg. destroying a few tanks.
 
 
 ## Basic facts about IT infrastructure in Russia
