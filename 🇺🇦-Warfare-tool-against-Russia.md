@@ -68,7 +68,7 @@ During war, it can be used for:
    - including to filesystems [encrypted](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) by Bitlocker, VeraCrypt or LUKS
 - [injecting keys allowing remote access](https://github.com/drivebadger/injectors-playground/tree/master/luks) (eg. to `~/.ssh/authorized_keys` for selected users)
 - replacing passwords stored in files like `/etc/shadow`, `.htpasswd` or others
-- replacing any other data (eg. financial, inventory etc.)
+- replacing and falsifying any other data (eg. financial, inventory etc.)
 - injecting all kinds of malicious software:
    - backdoors allowing for remote access in non-standard ways
    - spyware allowing to receive data from the device in the future
