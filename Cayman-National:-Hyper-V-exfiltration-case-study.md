@@ -8,7 +8,7 @@ Cayman National Corporation was set up in 1974 and has provided its customers wi
 
 In 2019, popular hacktivist Phineas Fisher [released](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) about 2 terabytes of data stolen from Cayman National. That leak included, amongst other files, "October 2019" directory with 11 7-Zip archives, containing 25 virtual drive image files in [Hyper-V format](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers) (VHD and VHDX).
 
-We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse test data. So this study shows, how Drive Badger performs in a real case.
+We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse synthetic benchmark. So, this study shows, how Drive Badger performs in a real case.
 
 ## Overview of the files
 
@@ -66,6 +66,12 @@ From our other tests, it looks that these [compression ratios](https://github.co
 - VHD containers tend to have better compression ratios than [VHDX](https://www.altaro.com/hyper-v/understanding-working-vhdx-files/) - we are not sure, why (both these formats are very similar)
 - dynamic size containers have worse compression ratios, than fixed size containers (however still can be smaller for fresh systems)
 - containers with user data usually have worse compression ratios, than containers with Windows files, or with `Program Files` directories - and it always depends on type of data, and filesystem fragmentation (or, how much free space were previously allocated)
+
+## The deeper look: how much space is saved using Drive Badger?
+
+One of the main advantages of Drive Badger over competing solutions, as well as scripts made ad-hoc, is the performance of the exfiltration process, understood as both [speed](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script), and reduced amount of space required on target drive. Let's now break down the full space usage into space exfiltrated, excluded by over 400 unique [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules):
+
+<img src="https://payload.pl/wp-content/uploads/2022/04/cayman-breakdown-en.png">
 
 
 
