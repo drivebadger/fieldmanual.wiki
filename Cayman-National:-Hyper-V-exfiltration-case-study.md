@@ -91,7 +91,7 @@ So, the dark grey parts of the diagram represent:
 - everything that was too hard to find it repeatable/invaluable
 
 Particularly in Cayman National case, most space is required for:
-- Microsoft SQL Server databases (live databases and their numerous backups stored in many directories - mostly related to [AML](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/financial-supervision-and-risk-management/anti-money-laundering-and-countering-financing-terrorism_en) and lots of other specialized banking software written by [Primacy Corporation](https://www.linkedin.com/company/primacy-corporation/about/))
+- Microsoft SQL Server databases (live databases and their numerous backups stored in many directories - mainly related to [AML](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/financial-supervision-and-risk-management/anti-money-laundering-and-countering-financing-terrorism_en) and other specialized banking software written by [Primacy Corporation](https://www.linkedin.com/company/primacy-corporation/about/))
 - document scans - mostly related to [Laserfiche DMS](https://www.laserfiche.com/products/document-management/), but also done different way
 - Outlook PST files - and probably another 0.3 TB of Exchange 2013 mail data is stored into broken `CN-EX01_S.vhdx` container
 
