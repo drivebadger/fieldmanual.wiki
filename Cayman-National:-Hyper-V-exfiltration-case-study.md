@@ -17,7 +17,7 @@ From 25 virtual drive image files unpacked from "October 2019" directory:
 - 3 files are broken to the point, where nothing can be done with them except of making compressed raw copy
 - 1 file is broken in some special way (this will be further discussed below)
 
-Let's take a closed look at the files
+Let's take a closed look at the files. Each image has from 1 to 3 NTFS partitions inside - always exactly 1 "main" partition, and possibly some additional boot partitions. In the below table, we just added up files and megabytes from boot partitions into main ones.
 
 |                                                | image size \[MB\] | total space usage \[MB\] | total space usage \[%\] | total files   |
 | ---------------------------------------------- | ----------------- | ------------------------ | ----------------------- | ------------- |
