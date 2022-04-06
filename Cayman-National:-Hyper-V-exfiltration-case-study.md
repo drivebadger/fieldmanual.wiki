@@ -8,7 +8,7 @@ Cayman National Corporation was set up in 1974 and has provided its customers wi
 
 In 2019, popular hacktivist Phineas Fisher [released](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) about 2 terabytes of data stolen from Cayman National. That leak included, amongst other files, "October 2019" directory with 11 7-Zip archives, containing 25 virtual drive image files in [Hyper-V format](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers) (VHD and VHDX).
 
-Analysis within this case study is based on this leak.
+We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse test data. So this study shows, how Drive Badger performs in a real case.
 
 ## Overview of the files
 
@@ -59,7 +59,7 @@ The below diagram shows the compression ratio of these images:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-broken-en.png">
 
-From our other tests, it looks that these [compression ratios](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#compression-methods) are quite representative (for `lz -1` mode):
+From our other tests, it looks that these [compression ratios](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#compression-methods) are quite representative (for `lz4 -1` compression method):
 
 - for Windows and Windows Server hosts, with at least few months history of installing updates, you can expect ~40-45% ratio for main filesystem
 - for fresh Windows hosts, where free space on virtual drive was not previously allocated and still contains mostly zero bytes, you can expect much better compression ratio, even 30% (but usually rather around 35%)
