@@ -93,7 +93,7 @@ So, the dark grey parts of the diagram represent:
 Particularly in Cayman National case, most space is required for:
 - Microsoft SQL Server databases (live databases and their numerous backups stored in many directories - mainly related to [AML](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/financial-supervision-and-risk-management/anti-money-laundering-and-countering-financing-terrorism_en) and other specialized banking software written by [Primacy Corporation](https://www.linkedin.com/company/primacy-corporation/about/))
 - document scans - mostly related to [Laserfiche DMS](https://www.laserfiche.com/products/document-management/), but also done different way
-- Outlook PST files (and probably another 300+ GB of mail data in Exchange 2013 format is stored in broken `CN-EX01_S.vhdx` container, which needs to be exfiltrated serapately, as raw file)
+- Outlook PST files (and another 300+ GB of mail data in Exchange 2013 format is stored inside broken `CN-EX01_S.vhdx` container, which needs to be exfiltrated serapately, as raw file)
 
 
 
