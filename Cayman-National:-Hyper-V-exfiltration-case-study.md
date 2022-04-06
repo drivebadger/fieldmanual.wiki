@@ -44,6 +44,10 @@ Let's take a closed look at the files. Each image has from 1 to 3 NTFS partition
 | Primacy2016\_SQL/SQL\_D.vhdx                   | 307 204           | 230 271                  | 74,96                   | 18 520        |
 |                                                | 2 920 512 (total MB) |                       | 60,91 (average)         | 12 361 606 (total files) |
 
+What draws attention, is quite large percentage of used space on several drives. This issue is shown in this diagram:
+
+<img src="https://payload.pl/wp-content/uploads/2022/04/cayman-space-usage-en.png">
+
 
 
 
