@@ -1,16 +1,16 @@
-## Cayman National
+## About Cayman National
 
 Established in the Isle of Man, since 1985 [Cayman National](https://www.camanabay.com/things-to-do-grand-cayman/cayman-national/) offers a range of local private client wealth management services encompassing Banking, Fiduciary and Fund Custody Services. It forms part of the Cayman National Corporation group of companies, with offices located in the Isle of Man, Cayman Islands and Dubai.
 
 Cayman National Corporation was set up in 1974 and has provided its customers with a comprehensive range of domestic and international financial services. Its portfolio of clients range from wealthy individuals and their families through to entrepreneurs, smaller companies, investment business, financial intermediaries and charitable concerns.
 
-## 2019 leak
+## About 2019 leak
 
 In 2019, popular hacktivist Phineas Fisher [released](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) about 2 terabytes of data stolen from Cayman National. That leak included, amongst other files, "October 2019" directory with 11 7-Zip archives, containing 25 virtual drive image files in [Hyper-V format](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers) (VHD and VHDX).
 
 Analysis within this case study is based on this leak.
 
-## The files
+## Overview of the files
 
 From 25 virtual drive image files unpacked from "October 2019" directory:
 - 21 files are complete and readable
@@ -47,6 +47,17 @@ Let's take a closed look at the files. Each image has from 1 to 3 NTFS partition
 What draws attention, is quite large percentage of used space on several drives. This issue is shown in this diagram:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-space-usage-en.png">
+
+### Broken files
+
+As we mentioned above, 4 virtual drive image files were broken, in 2 different ways:
+
+- `CN-FS01_D.vhdx` image, containing documents from internal file server, was broken in some tricky way that allowed `qemu` to mount it - which lead to unsuccessful exfiltration (from total 148 gigabytes, 0 files were exfiltrated, only some broken symbolic links)
+- other 3 files (Active Directory domain controller, and Exchange 2013 server) were unreadable by `qemu`, which caused their exfiltration as raw files
+
+The below diagram shows the compression ratio of these images:
+
+<img src="https://payload.pl/wp-content/uploads/2022/04/cayman-broken-en.png">
 
 
 
