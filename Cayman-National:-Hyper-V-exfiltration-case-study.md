@@ -69,10 +69,12 @@ From our other tests, it looks that these [compression ratios](https://github.co
 
 ## The deeper look: how much space is saved using Drive Badger?
 
-One of the main advantages of Drive Badger over competing solutions, as well as scripts made ad-hoc, is the performance of the exfiltration process, understood as both [speed](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script), and reduced amount of data required to copy to target drive. Let's now break down the original data into:
-- space required for data to be exfiltrated
-- space saved by excluding less valuable data using over 400 unique [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules)
-- free space inside original containers (which is also saved by exfiltrating only individual files, instead of whole virtual drives)
+One of the main advantages of Drive Badger over competing solutions, as well as scripts made ad-hoc, is the performance of the exfiltration process, understood as both [speed](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script), and reduced amount of data required to copy to target drive.
+
+Let's now break down 2.92 TB of the original data (excluding broken containers) into:
+- space required for data to be exfiltrated (1.36 TB overall, or 46.6%)
+- space saved by excluding less valuable data using over 400 unique [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules) (0.48 TB overall)
+- 1.08 TB of remaining free space inside original containers (which is also saved by exfiltrating only individual files, instead of whole virtual drives)
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-breakdown-en.png">
 
