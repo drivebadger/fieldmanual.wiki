@@ -42,7 +42,6 @@ Let's take a closed look at the files. Each image has from 1 to 3 NTFS partition
 | Primacy/Primacy\_E.vhd                         | 266 240           | 90 596                   | 34,03                   | 25 077        |
 | Primacy2016\_SQL/SQL\_C.vhdx                   | 102 404           | 93 453                   | 91,26                   | 369 913       |
 | Primacy2016\_SQL/SQL\_D.vhdx                   | 307 204           | 230 271                  | 74,96                   | 18 520        |
-|                                                |                   |                          |                         |               |
 |                                                | 2 920 512 (total MB) |                       | 60,91 (average)         | 12 361 606 (total files) |
 
 
