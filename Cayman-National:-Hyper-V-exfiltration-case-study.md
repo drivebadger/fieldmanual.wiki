@@ -62,7 +62,7 @@ The below diagram shows the compression ratio of these images:
 From our other tests, it looks that these [compression ratios](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#compression-methods) are quite representative (for `lz -1` mode):
 
 - for Windows and Windows Server hosts, with at least few months history of installing updates, you can expect ~40-45% ratio for main filesystem
-- for fresh Windows hosts, where free space on virtual drive still contains zero bytes, you can expect much better compression ratio, even 30% (but usually rather around 35%)
+- for fresh Windows hosts, where free space on virtual drive was not previously allocated and still contains mostly zero bytes, you can expect much better compression ratio, even 30% (but usually rather around 35%)
 - VHD containers tend to have better compression ratios than [VHDX](https://www.altaro.com/hyper-v/understanding-working-vhdx-files/) - we are not sure, why (both these formats are very similar)
 - dynamic size containers have worse compression ratios, than fixed size containers (however still can be smaller for fresh systems)
 - containers with user data usually have worse compression ratios, than containers with Windows files, or with `Program Files` directories - and it always depends on type of data, and filesystem fragmentation (or, how much free space were previously allocated)
