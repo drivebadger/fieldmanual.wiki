@@ -80,7 +80,7 @@ Let's now break down 2.92 TB of the original data (excluding broken containers) 
 
 Of course, as it is shown on the diagram, the exfiltrated to excluded data ratio differs between containers.
 
-In general, a fresh installed Windows, without any user generated files, or additional installed programs, requires less than 1 GB of space for exfiltration - while most Windows internal files, and many other groups of files repeatable between computers (eg. Adobe Reader, antivirus databases etc.), are excluded by the [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules) (the yellow parts on the diagram).
+In general, a fresh installed Windows, without any user generated files, or additional installed programs, requires less than 1 GB of space for exfiltration - since most Windows internal files, and many other groups of files repeatable between computers (eg. Adobe Reader, antivirus databases etc.), are excluded by the [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules) (the yellow parts on the diagram).
 
 So, the dark grey parts of the diagram represent:
 - files generated (downloaded etc.) by user(s)
