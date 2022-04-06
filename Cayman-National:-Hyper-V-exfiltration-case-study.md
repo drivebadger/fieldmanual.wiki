@@ -10,13 +10,19 @@ In 2019, popular hacktivist Phineas Fisher [released](https://securityaffairs.co
 
 Analysis within this case study is based on this leak.
 
-## First look at the files
+## The files
 
+From 25 virtual drive image files unpacked from "October 2019" directory:
+- 21 files are complete and readable
+- 3 files are broken to the point, where nothing can be done with them except of making compressed raw copy
+- 1 file is broken in some special way (this will be further discussed below)
+
+Let's take a closed look at the files
 
 |                                                | image size \[MB\] | total space usage \[MB\] | total space usage \[%\] | total files   |
 | ---------------------------------------------- | ----------------- | ------------------------ | ----------------------- | ------------- |
-| Athol/Virtual Hard Disks/Athol\_C.vhd          | 71 680            | 61 522                   | 85,83                   | 301 381       |
-| Athol/Virtual Hard Disks/Athol\_S.vhd          | 430 080           | 345 568                  | 80,35                   | 405 639       |
+| Athol_-_File_Application_Server/Virtual Hard Disks/Athol\_C.vhd | 71 680            | 61 522                   | 85,83                   | 301 381       |
+| Athol_-_File_Application_Server/Virtual Hard Disks/Athol\_S.vhd | 430 080           | 345 568                  | 80,35                   | 405 639       |
 | CN-AMLT/CN-AMLT\_C.vhdx                        | 51 204            | 24 351                   | 47,56                   | 167 501       |
 | CN-FS01/CN-FS01\_C.vhdx                        | 71 684            | 26 569                   | 37,06                   | 204 568       |
 | CN-PAMLT/CN-PAMLT\_C.vhdx                      | 51 204            | 26 015                   | 50,81                   | 169 695       |
