@@ -111,7 +111,7 @@ In general, exfiltration performance distribution follows the distribution of fi
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-performance-en.png">
 
-VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [qemu](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many sorts of problems, but also slow. Or, more precisely, it adds huge overhead to all file operations. This is visible especially for magnetic drives (yellow bars on the above diagram), where exfiltration performance is horribly low.
+VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [QEMU](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many sorts of problems, but also slow. Or, more precisely, it adds huge overhead to all file operations. This is visible especially for magnetic drives (yellow bars on the above diagram), where exfiltration performance is horribly low.
 
 
 
