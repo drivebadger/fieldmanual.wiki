@@ -95,11 +95,16 @@ Particularly in Cayman National case, most space is required for:
 - document scans - mostly related to [Laserfiche DMS](https://www.laserfiche.com/products/document-management/), but also standalone PDF files
 - Outlook PST files (and another 300+ GB of mail data in Exchange 2013 format is stored inside broken `CN-EX01_S.vhdx` container, which needs to be exfiltrated serapately, as raw file)
 
-## Big files vs small files
+## Exfiltration performance: big vs small files
 
 From files mentioned above, Microsoft SQL Server databases and Outlook PST files are very big - usually multiple gigabytes per file. However, document scans (especially created by Laserfiche software) are very small files. On the other side, there are lots of them - in fact, 87.4% of all exfiltrated files, or 70.2% of all source files, belong to Laserfiche DMS data volumes.
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-exfiltrated-files-en.png">
+
+
+
+
+<img src="https://payload.pl/wp-content/uploads/2022/04/cayman-performance-ssd-en.png">
 
 
 
