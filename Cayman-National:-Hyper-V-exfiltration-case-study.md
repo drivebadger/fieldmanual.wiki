@@ -107,17 +107,19 @@ How this affects exfiltration performance?
 
 On the other hand, small files can be read at once (technically in 3 system calls: `stat`, `open` and `read`), while bigger files may need multiple subsequent accesses. In some very specific scenarios, mainly on magnetic drives or slow iSCSI links, and VHDX containers, exfiltration of big files can be very slow, much slower than for small files. However, our experiments clearly showed that most performance peaks and drops, or other performance-affecting anomalies, are faults of `qemu`, which is very sensitive to problems with VMDK/VHD/VHDX containers, or underlying filesystems, especially when the underlying device has slow or saturated I/O.
 
-In general, exfiltration performance distribution follows distribution of file sizes inside each container:
+In general, exfiltration performance distribution follows the distribution of file sizes within each container:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-performance-ssd-en.png">
 
-
-
-
 ## Exfiltration performance: SSD vs magnetic drives
 
+VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [qemu](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many types of problems, but also slow. Or, more precisely, it adds huge overhead to all file operations.
+
+This is visible especially for magnetic drives
 
 
+
+## About test hardware
 
 
 ## Legal disclaimer
