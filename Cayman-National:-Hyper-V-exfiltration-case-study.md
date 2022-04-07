@@ -118,7 +118,7 @@ This is especially visible for magnetic drives (yellow bars on the above diagram
 
 ## About test hardware
 
-All tests were performed on the following hardware:
+All tests were performed on [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) 2021.1 with kernel 5.10.13-1kali1 (amd64), on the following hardware:
 - [Dell Optiplex 9010 SFF](https://www.dell.com/support/home/en-us/product-support/product/optiplex-9010/docs)
 - CPU: [Core i7-3770](https://ark.intel.com/content/www/us/en/ark/products/65719/intel-core-i73770-processor-8m-cache-up-to-3-90-ghz.html) - 8 threads, 8 MB L3 cache, 3.40GHz, [Passmark score 6395](https://www.cpubenchmark.net/cpu.php?id=896) (as for April 2022), [AES-NI](https://en.wikipedia.org/wiki/AES_instruction_set) support
 - memory: 8 GB - DDR3 1600MHz
@@ -131,9 +131,6 @@ Drive and encryption configuration:
 - all drives were connected to front USB 3.0 ports
 - source drives were formatted as single ext4 partition, without any encryption (hardware or software)
 - target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard configuration prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
-
-[Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) 2021.1 with kernel 5.10.13-1kali1 (amd64)
-
 
 
 ## Legal disclaimer
