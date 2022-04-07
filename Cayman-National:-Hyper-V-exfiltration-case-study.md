@@ -120,7 +120,7 @@ This is especially visible for magnetic drives (yellow bars on the above diagram
 
 All tests were performed on the following hardware:
 - [Dell Optiplex 9010 SFF](https://www.dell.com/support/home/en-us/product-support/product/optiplex-9010/docs)
-- CPU: [Core i7-3770](https://ark.intel.com/content/www/us/en/ark/products/65719/intel-core-i73770-processor-8m-cache-up-to-3-90-ghz.html) - 8 threads, 8 MB L3 cache, 3.40GHz, [Passmark score 6395](https://www.cpubenchmark.net/cpu.php?id=896) (as for March 2022), [AES-NI](https://en.wikipedia.org/wiki/AES_instruction_set) support
+- CPU: [Core i7-3770](https://ark.intel.com/content/www/us/en/ark/products/65719/intel-core-i73770-processor-8m-cache-up-to-3-90-ghz.html) - 8 threads, 8 MB L3 cache, 3.40GHz, [Passmark score 6395](https://www.cpubenchmark.net/cpu.php?id=896) (as for April 2022), [AES-NI](https://en.wikipedia.org/wiki/AES_instruction_set) support
 - memory: 8 GB - DDR3 1600MHz
 - source SSD drive 1: [WD Elements SE 2TB USB 3.2 Gen. 1](https://www.x-kom.pl/p/671086-dysk-zewnetrzny-ssd-wd-elements-se-2tb-usb-32-gen-1-czarny.html)
 - source SSD drive 2: [GOODRAM HL100 1TB USB 3.2 Gen. 2](https://www.x-kom.pl/p/614959-dysk-zewnetrzny-ssd-goodram-hl100-1tb-usb-32-gen-2-szary.html)
