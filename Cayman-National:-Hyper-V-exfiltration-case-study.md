@@ -95,7 +95,7 @@ Particularly in Cayman National case, most space is required for:
 - document scans - mostly related to [Laserfiche DMS](https://www.laserfiche.com/products/document-management/), but also standalone PDF files
 - Outlook PST files (and another 300+ GB of mail data in Exchange 2013 format is stored inside broken `CN-EX01_S.vhdx` container, which needs to be exfiltrated serapately, as raw file)
 
-## Exfiltration performance: big vs small files
+## Exfiltration performance: big vs small files, SSD vs magnetic drives
 
 From files mentioned above, Microsoft SQL Server databases and Outlook PST files are very big - typically multiple gigabytes per file. However, document scans (especially created by Laserfiche software) are very small files. On the other side, there are lots of them - in fact, 87.4% of all exfiltrated files, or 70.2% of all source files, belong to Laserfiche DMS data volumes.
 
@@ -109,13 +109,9 @@ On the other hand, small files can be read at once (technically in 3 system call
 
 In general, exfiltration performance distribution follows the distribution of file sizes within each container:
 
-<img src="https://payload.pl/wp-content/uploads/2022/04/cayman-performance-ssd-en.png">
+<img src="https://payload.pl/wp-content/uploads/2022/04/cayman-performance-en.png">
 
-## Exfiltration performance: SSD vs magnetic drives
-
-VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [qemu](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many types of problems, but also slow. Or, more precisely, it adds huge overhead to all file operations.
-
-This is visible especially for magnetic drives
+VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [qemu](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many sorts of problems, but also slow. Or, more precisely, it adds huge overhead to all file operations. This is visible especially for magnetic drives (yellow bars on the above diagram), where exfiltration performance is horribly low.
 
 
 
