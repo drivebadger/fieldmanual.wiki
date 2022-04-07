@@ -102,4 +102,4 @@ Particularly in Cayman National case, most space is required for:
 
 1. While the leaked files are very easy to find, we obviously cannot provide direct links to them for legal reasons.
 
-2. We did not process data from these files for any other reason, than testing and benchmarking of Drive Badger exfiltration process itself, and preparing this case study. We were not interested in any details regarding Cayman National (or their clients') business operations. And we were not involved in, or affiliated with the original leak in any way.
+2. We did not process data from these files for any other reason, than testing and benchmarking of Drive Badger exfiltration process itself, and preparing this case study. Particularly we were not interested in any details regarding Cayman National (or their clients') business operations. And we were not involved in, or affiliated with the original leak in any way.
