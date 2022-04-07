@@ -97,9 +97,7 @@ Particularly in Cayman National case, most space is required for:
 
 ## Big files vs small files
 
-From files mentioned above, Microsoft SQL Server databases and Outlook PST files are very big - usually multiple gigabytes per file. However, document scans (especially created by Laserfiche software) are very small files.
-
-On the other side, there are lots of them - in fact, 87.4% of all exfiltrated files, or 70.2% of all source files, are Laserfiche DMS data volumes.
+From files mentioned above, Microsoft SQL Server databases and Outlook PST files are very big - usually multiple gigabytes per file. However, document scans (especially created by Laserfiche software) are very small files. On the other side, there are lots of them - in fact, 87.4% of all exfiltrated files, or 70.2% of all source files, belong to Laserfiche DMS data volumes.
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-exfiltrated-files-en.png">
 
