@@ -105,7 +105,7 @@ How this affects exfiltration performance?
 - many small files are obviously much slower to exfiltrate than big files
 - complex directory structures (eg. Laserfiche DMS data volumes) also slow down the exfiltration process, comparing with the same set of files, but in flattened directory structure
 
-On the other hand, small files can be read at once (technically in 3 system calls: `stat`, `open` and `read`), while bigger files may need multiple subsequent accesses. In some very specific scenarios, mainly on magnetic drives or slow iSCSI links, and VHDX containers, exfiltration of big files can be very slow, much slower than for small files - however such exceptions should be treated as faults of `qemu` (which is used to mount VMDK/VHD/VHDX containers), rather than anything else.
+On the other hand, small files can be read at once (technically in 3 system calls: `stat`, `open` and `read`), while bigger files may need multiple subsequent accesses. In some very specific scenarios, mainly on magnetic drives or slow iSCSI links, and VHDX containers, exfiltration of big files can be very slow, much slower than for small files. However, our experiments clearly showed that most performance peaks and drops, or other performance-affecting anomalies, are faults of `qemu`, which is very sensitive to problems with VMDK/VHD/VHDX containers, or underlying filesystems, especially when the underlying device has slow or saturated I/O.
 
 In general, exfiltration performance distribution follows distribution of file sizes inside each container:
 
