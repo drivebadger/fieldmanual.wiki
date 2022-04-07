@@ -130,7 +130,7 @@ All tests were performed on [Kali Linux](https://github.com/drivebadger/drivebad
 Drive and encryption configuration:
 - all drives were connected to front USB 3.0 ports
 - source drives were formatted as single ext4 partition, without any encryption (hardware or software)
-- target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard configuration prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
+- target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard Drive Badger configuration + [VMware/Hyper-V exfiltration support](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#installing) prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
 
 
 ## Legal disclaimer
