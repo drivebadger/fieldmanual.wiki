@@ -67,7 +67,7 @@ From our other tests, it looks that these [compression ratios](https://github.co
 - dynamic size containers have worse compression ratios, than fixed size containers (however still can be smaller for fresh systems)
 - containers with user data usually have worse compression ratios, than containers with Windows files, or with `Program Files` directories - and it always depends on type of data, and filesystem fragmentation (or, how much free space were previously allocated)
 
-## The deeper look: how much space is saved using Drive Badger?
+## How much space is saved using Drive Badger?
 
 One of the main advantages of Drive Badger over competing solutions, as well as scripts made ad-hoc, is the performance of the exfiltration process, understood as both [speed](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script), and reduced amount of data required to copy to target drive.
 
@@ -105,6 +105,13 @@ From files mentioned above, Microsoft SQL Server databases and Outlook PST files
 
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-performance-ssd-en.png">
+
+
+
+
+## Exfiltration performance: SSD vs magnetic drives
+
+
 
 
 
