@@ -114,7 +114,7 @@ In general, exfiltration performance distribution follows the distribution of fi
 
 VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [QEMU](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many sorts of problems, but also slow. Or, more precisely, it adds huge overhead to each file/directory operation.
 
-This is especially visible for magnetic drives (yellow bars on the above diagram), where exfiltration performance is by average 8.5x lower than for SSD drives - and can be dramatically low for main Windows partitions (eg. `CN-SQL_C.vhdx` or `CD-Intranet_C.vhdx` above).
+This is especially visible for magnetic drives (yellow bars on the above diagram), where exfiltration performance is by average 11.7x lower than for SSD drives - and can be dramatically low for main Windows partitions (eg. `CN-SQL_C.vhdx` or `CD-Intranet_C.vhdx` above).
 
 
 ## About test hardware
