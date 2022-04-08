@@ -8,7 +8,8 @@ Cayman National Corporation was set up in 1974 and has provided its customers wi
 
 In 2019, popular hacktivist Phineas Fisher [released](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) about 2 terabytes of data stolen from Cayman National. That leak included, amongst other files, "October 2019" directory with 11 7-Zip archives, containing 25 virtual drive image files in [Hyper-V format](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers) (VHD and VHDX).
 
-We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse synthetic benchmark. So, this study shows, how Drive Badger performs in a real case.
+We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse synthetic benchmark - and, at the same time, these files are publicly available, so anyone can download them and verify all results presented below.
+
 
 ## Overview of the files
 
