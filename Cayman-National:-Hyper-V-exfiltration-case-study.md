@@ -8,7 +8,7 @@ Cayman National Corporation was set up in 1974 and has provided its customers wi
 
 In 2019, popular hacktivist Phineas Fisher [released](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) about 2 terabytes of data stolen from Cayman National. That leak included, amongst other files, "October 2019" directory with 11 7-Zip archives, containing 25 virtual drive image files in [Hyper-V format](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers) (VHD and VHDX).
 
-We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse synthetic benchmark - and, at the same time, these files are publicly available, so anyone can download them and verify all results presented below.
+We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse synthetic benchmark - and, at the same time, these files are publicly available, so anyone can download them and verify [all results](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true) presented below.
 
 
 ## Overview of the files
@@ -132,6 +132,13 @@ Drive and encryption configuration:
 - all drives were connected to front USB 3.0 ports
 - source drives were formatted as single ext4 partition, without any encryption (hardware or software)
 - target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard Drive Badger configuration + [Hyper-V exfiltration support](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#installing), prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
+
+
+## Availability of raw data
+
+[This spreadsheet](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true) contains all raw data regarding both source files, and exfiltration process performance.
+
+If you want to discuss these data, or want us to clarify anything that is missing or unclear, please contact us via email in the site footer.
 
 
 ## Legal disclaimer
