@@ -113,7 +113,7 @@ In general, exfiltration performance distribution follows the distribution of fi
 
 VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [QEMU](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many sorts of problems, but also slow. Or, more precisely, it adds huge overhead to each file/directory operation.
 
-This is especially visible for magnetic drives (yellow bars on the above diagram), where exfiltration performance is by average 8.5x slower than for SSD drives - and can be dramatically low for main Windows partitions (eg. `CN-SQL_C.vhdx` or `CD-Intranet_C.vhdx` above).
+This is especially visible for magnetic drives (yellow bars on the above diagram), where exfiltration performance is by average 8.5x lower than for SSD drives - and can be dramatically low for main Windows partitions (eg. `CN-SQL_C.vhdx` or `CD-Intranet_C.vhdx` above).
 
 
 ## About test hardware
@@ -130,7 +130,7 @@ All tests were performed on [Kali Linux](https://github.com/drivebadger/drivebad
 Drive and encryption configuration:
 - all drives were connected to front USB 3.0 ports
 - source drives were formatted as single ext4 partition, without any encryption (hardware or software)
-- target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard Drive Badger + [Hyper-V exfiltration support](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#installing) configuration prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
+- target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard Drive Badger configuration + [Hyper-V exfiltration support](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#installing), prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
 
 
 ## Legal disclaimer
