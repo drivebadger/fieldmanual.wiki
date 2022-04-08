@@ -145,4 +145,6 @@ If you want to discuss these data, or want us to clarify anything that is missin
 
 1. While the original files leaked in 2019 are very easy to find, we obviously cannot provide direct links to them for legal reasons.
 
-2. We did not process data from these leaked files for any other reason, than testing and benchmarking of Drive Badger exfiltration process itself, and preparing this case study. Particularly we were not interested in any details regarding Cayman National (or their clients') business operations. And we were not involved in, or affiliated with the original leak in any way.
+2. We did not process data from these leaked files for any other reason, than testing and benchmarking of Drive Badger exfiltration process itself, and preparing this case study. Particularly we were not interested in any details regarding Cayman National (or their clients') business operations.
+
+3. We were not involved in, or affiliated with the original leak in any way. We just downloaded the files, just like anyone else can do.
