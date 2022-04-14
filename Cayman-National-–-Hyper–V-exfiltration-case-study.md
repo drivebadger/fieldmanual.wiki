@@ -15,7 +15,7 @@ We decided to prepare a case study based on these files, since they are **real c
 
 From 25 virtual drive image files unpacked from "October 2019" directory:
 - 21 files are complete and readable
-- 3 files are broken to the point, where nothing can be done with them except of making compressed raw copy
+- 3 files are broken to the point, where nothing can be done with them during exfiltration, except of making compressed raw copy for [later manual recovery](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#hyper-v-and-unclean-shutdown)
 - 1 file is broken in some special way (this will be further discussed below)
 
 Let's take a closed look at the files. Each image has from 1 to 3 NTFS partitions inside - always exactly 1 "main" partition, and possibly some additional boot partitions. In the below table, we just added up files and megabytes from boot partitions into main ones.
@@ -54,7 +54,7 @@ What drawn our attention, was quite high percentage of used space on several dri
 As we mentioned above, 4 virtual drive image files were broken, in 2 different ways:
 
 - `CN-FS01_D.vhdx` image, containing documents from internal file server, was broken in some tricky way that allowed `qemu` to mount it - which lead to unsuccessful exfiltration (from total 148 gigabytes, 0 files were exfiltrated, only some broken symbolic links)
-- other 3 files (Active Directory domain controller, and Exchange 2013 server) were unreadable by `qemu`, which caused their exfiltration as raw files
+- other 3 files (Active Directory domain controller, and Exchange 2013 server) were [unreadable by `qemu`](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#hyper-v-and-unclean-shutdown), which caused their exfiltration as raw files
 
 The below diagram shows the compression ratio of these images:
 
