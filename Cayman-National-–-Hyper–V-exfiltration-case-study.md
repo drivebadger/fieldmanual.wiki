@@ -51,10 +51,12 @@ What drawn our attention, was quite high percentage of used space on several dri
 
 ### Broken files
 
-As we mentioned above, 4 virtual drive image files were broken, in 2 different ways:
+As we mentioned above, 4 virtual drive image files were broken, in 3 different ways:
 
 - `CN-FS01_D.vhdx` image, containing documents from internal file server, was broken in some tricky way that allowed `qemu` to mount it - which lead to unsuccessful exfiltration (from total 148 gigabytes, 0 files were exfiltrated, only some broken symbolic links)
-- other 3 files (Active Directory domain controller, and Exchange 2013 server) were [unreadable by `qemu`](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#hyper-v-and-unclean-shutdown), which caused their exfiltration as raw files
+- `CN-DC1_C.vhdx` image containing Active Directory domain controller main filesystem, was unreadable by `qemu` (and thus exfiltrated as raw file), [recoverable manually only using 7-Zip](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#another-generic-approach)
+- other 2 images (Exchange 2013 server) were also [unreadable by `qemu`](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#hyper-v-and-unclean-shutdown), which caused their exfiltration as raw files - but needed only [replaying journal to recover data](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#hyper-v-and-unclean-shutdown)
+
 
 The below diagram shows the compression ratio of these images:
 
